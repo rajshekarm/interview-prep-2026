@@ -14,8 +14,7 @@ public class FIndDuplicates {
                                                     else { 
                                                         seen.add(num);
                                                         return true;
-                                                    }
-                                                        
+                                                    }      
                                                 })
                                         .toList();
 

@@ -20,7 +20,7 @@ public class WordFrequency {
                                         .collect(Collectors.groupingBy(str->str, TreeMap::new, Collectors.counting()));
 
         for(Map.Entry<String, Long> entry:freq.entrySet())
-            System.out.println(entry.getKey() + ": " + entry.getValue());
+            System.out.println(entry.getKey() + ": " + entry.getValue());   
 
 
     }
