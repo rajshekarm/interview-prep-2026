@@ -3,6 +3,8 @@
 Java/.idea/
 *.iml
 
+.idea/
+
 # Compiled Java files
 out/
 *.class
